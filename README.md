@@ -25,6 +25,7 @@ All the tools will be installed inside `~/artillery` folder.
      - [hakrawler](https://github.com/hakluke/hakrawler)
      - [httpx](https://github.com/projectdiscovery/httpx)
      - [naabu](https://github.com/projectdiscovery/naabu)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
      - [nuclei](https://github.com/projectdiscovery/nuclei)
      - [waybackurls](https://github.com/tomnomnom/waybackurls)
 
